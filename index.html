@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Curso interactivo: Seguridad en aplicaciones web. Ing. Andres Felipe Osorio Quintero.">
+<title>Seguridad en aplicaciones web</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<header class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <p class="tag">Curso interactivo 2027 en adelante</p>
+    <h1>Seguridad en aplicaciones web</h1>
+    <p class="lead">Aprende a proteger aplicaciones web desde el diseno hasta la produccion, con teoria actualizada, ejemplos y laboratorios interactivos que funcionan en tu navegador.</p>
+    <p class="teacher">Docente: <strong>Ingeniero de Software Andres Felipe Osorio Quintero</strong></p>
+    <div class="cta">
+      <a class="btn" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos en YouTube</a>
+      <button class="btn ghost" id="toggleAll" type="button">Expandir todos los modulos</button>
+    </div>
+    <ul class="stats" id="stats"></ul>
+  </div>
+</header>
+<main class="wrap">
+  <div class="bar"><input id="search" type="search" placeholder="Buscar un tema (ej: XSS, cookies, TLS)" aria-label="Buscar tema"><span id="count"></span></div>
+  <section id="modules" aria-label="Modulos del curso"></section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Seguridad en aplicaciones web - Ing. Andres Felipe Osorio Quintero</p>
+    <a class="btn" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos en YouTube</a>
+    <p class="small">Uso etico: practica solo en sistemas propios o con autorizacion escrita.</p>
+  </div>
+</footer>
+<button id="top" type="button" aria-label="Subir">Subir</button>
+<script src="script.js"></script>
+</body>
+</html>
